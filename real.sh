@@ -60,4 +60,3 @@ rc-service realm restart
 echo "[5/5] 检查服务与端口监听状态..."
 rc-service realm status || true
 ss -tulnp | grep -E '5000|5001' || true
-EOF
