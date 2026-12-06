@@ -1,4 +1,3 @@
-cat > /root/install-realm.sh <<'EOF'
 #!/bin/sh
 set -eu
 
